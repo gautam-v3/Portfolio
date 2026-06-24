@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
@@ -23,7 +24,9 @@
       <li><a href="#achievements">Achievements</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <a href="https://www.linkedin.com/in/gautamv0305/" target="_blank" rel="noopener" class="btn btn-chat">Let's Chat 💬</a>
+    <a href="https://www.linkedin.com/in/gautamv0305/" target="_blank" rel="noopener" class="btn btn-chat">
+      <i class="fa-solid fa-comment-dots"></i> Let's Chat
+    </a>
   </nav>
 
   <section class="hero" id="home">
@@ -44,39 +47,48 @@
         clean, responsive, and user-friendly digital experiences.
       </p>
 
-      <div class="tag-list fade-in d4">
-        <span class="tag">C</span>
-        <span class="tag">HTML</span>
-        <span class="tag">CSS</span>
-        <span class="tag">JavaScript</span>
-        <span class="tag">Git</span>
-        <span class="tag">GitHub</span>
+      <div class="tech-chip-list fade-in d4">
+        <span class="tech-chip"><i class="fa-solid fa-code"></i> C</span>
+        <span class="tech-chip"><i class="fa-brands fa-html5"></i> HTML</span>
+        <span class="tech-chip"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+        <span class="tech-chip"><i class="fa-brands fa-js"></i> JavaScript</span>
+        <span class="tech-chip"><i class="fa-brands fa-git-alt"></i> Git</span>
+        <span class="tech-chip"><i class="fa-brands fa-github"></i> GitHub</span>
       </div>
 
       <div class="hero-socials fade-in d4">
-        <a href="https://github.com/gautam0503" target="_blank" rel="noopener" class="social-btn social-mini">GitHub</a>
-        <a href="https://www.linkedin.com/in/gautamv0305/" target="_blank" rel="noopener" class="social-btn social-mini">LinkedIn</a>
-        <a href="https://leetcode.com/u/Gautamv33/" target="_blank" rel="noopener" class="social-btn social-mini">LeetCode</a>
-        <a href="mailto:gautamv0305@gmail.com" class="social-btn social-mini">Email</a>
+        <a href="https://github.com/gautam0503" target="_blank" rel="noopener" class="social-btn social-mini"><i class="fa-brands fa-github"></i> GitHub</a>
+        <a href="https://www.linkedin.com/in/gautamv0305/" target="_blank" rel="noopener" class="social-btn social-mini"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+        <a href="https://leetcode.com/u/Gautamv33/" target="_blank" rel="noopener" class="social-btn social-mini"><i class="fa-brands fa-leetcode"></i> LeetCode</a>
+        <a href="mailto:gautamv0305@gmail.com" class="social-btn social-mini"><i class="fa-solid fa-envelope"></i> Email</a>
       </div>
 
       <div class="hero-buttons fade-in d5">
-        <a href="#projects" class="btn btn-primary">View Projects</a>
-        <a href="cv.pdf" download="Gautam_Resume.pdf" class="btn btn-secondary">Download Resume ⬇</a>
+        <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="cv.pdf" download="Gautam_Resume.pdf" class="btn btn-secondary">Download Resume <i class="fa-solid fa-download"></i></a>
       </div>
 
       <div class="stat-grid fade-in d5">
         <div class="stat-card">
-          <p class="stat-number">50+</p>
-          <p class="stat-label">DSA Problems</p>
+          <div class="stat-icon"><i class="fa-solid fa-code"></i></div>
+          <div>
+            <p class="stat-number">50+</p>
+            <p class="stat-label">DSA Problems</p>
+          </div>
         </div>
         <div class="stat-card">
-          <p class="stat-number">4+</p>
-          <p class="stat-label">Projects</p>
+          <div class="stat-icon"><i class="fa-solid fa-folder-open"></i></div>
+          <div>
+            <p class="stat-number">4+</p>
+            <p class="stat-label">Projects</p>
+          </div>
         </div>
         <div class="stat-card">
-          <p class="stat-number">4th Year</p>
-          <p class="stat-label">@ VIT Vellore</p>
+          <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div>
+            <p class="stat-number">4th Year</p>
+            <p class="stat-label">@ VIT Vellore</p>
+          </div>
         </div>
       </div>
     </div>
@@ -86,11 +98,19 @@
       <div class="photo-ring">
         <svg class="ring-text" viewBox="0 0 300 300">
           <defs>
-            <path id="circlePath" d="M150,150 m-130,0 a130,130 0 1,1 260,0 a130,130 0 1,1 -260,0" />
+            <path id="topArc" d="M 20,150 A 130,130 0 0,1 280,150" />
+            <path id="bottomArc" d="M 20,150 A 130,130 0 0,0 280,150" />
           </defs>
           <text>
-            <textPath href="#circlePath" startOffset="0%">SOFTWARE ENGINEER • WEB DEVELOPER • PROBLEM SOLVER •</textPath>
+            <textPath href="#topArc" startOffset="2%">SOFTWARE ENGINEER • WEB DEVELOPER •</textPath>
           </text>
+          <text>
+            <textPath href="#bottomArc" startOffset="2%">PROBLEM SOLVER • OPEN SOURCE LEARNER •</textPath>
+          </text>
+          <circle class="ring-dot" cx="252.5" cy="252.5" r="5" />
+          <circle class="ring-dot" cx="47.5" cy="252.5" r="4" />
+          <circle class="ring-dot" cx="47.5" cy="47.5" r="5" />
+          <circle class="ring-dot" cx="252.5" cy="47.5" r="4" />
         </svg>
         <div class="photo-frame">
           <img src="profile.png" alt="Gautam" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
@@ -188,15 +208,15 @@
       Have an opportunity, a project, or just want to say hi? I'd love to hear from you.
     </p>
     <div class="hero-buttons contact-buttons">
-      <a href="mailto:gautamv0305@gmail.com?subject=Let's%20Work%20Together" class="btn btn-primary">Email Me ✉️</a>
-      <a href="https://www.linkedin.com/in/gautamv0305/" target="_blank" rel="noopener" class="btn btn-secondary">Connect on LinkedIn</a>
+      <a href="mailto:gautamv0305@gmail.com?subject=Let's%20Work%20Together" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Email Me</a>
+      <a href="https://www.linkedin.com/in/gautamv0305/" target="_blank" rel="noopener" class="btn btn-secondary"><i class="fa-brands fa-linkedin-in"></i> Connect on LinkedIn</a>
     </div>
   </section>
 
   <div class="social-links">
-    <a href="https://github.com/gautam0503" target="_blank" rel="noopener" class="social-btn">GitHub</a>
-    <a href="https://github.com/gautam-v3" target="_blank" rel="noopener" class="social-btn">GitHub 2</a>
-    <a href="https://leetcode.com/u/Gautamv33/" target="_blank" rel="noopener" class="social-btn">LeetCode</a>
+    <a href="https://github.com/gautam0503" target="_blank" rel="noopener" class="social-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+    <a href="https://github.com/gautam-v3" target="_blank" rel="noopener" class="social-btn"><i class="fa-brands fa-github"></i> GitHub 2</a>
+    <a href="https://leetcode.com/u/Gautamv33/" target="_blank" rel="noopener" class="social-btn"><i class="fa-brands fa-leetcode"></i> LeetCode</a>
   </div>
 
 </div>
@@ -229,12 +249,25 @@ function typeLoop() {
 typeLoop();
 
 const reveals = document.querySelectorAll('.reveal');
-const observer = new IntersectionObserver(entries => {
+const sectionObserver = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) entry.target.classList.add('visible');
   });
 }, { threshold: 0.15 });
-reveals.forEach(el => observer.observe(el));
+reveals.forEach(el => sectionObserver.observe(el));
+
+const navLinks = document.querySelectorAll('.nav-links a');
+const navSections = document.querySelectorAll('section[id]');
+const navObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navLinks.forEach(link => link.classList.remove('active'));
+      const match = document.querySelector('.nav-links a[href="#' + entry.target.id + '"]');
+      if (match) match.classList.add('active');
+    }
+  });
+}, { threshold: 0.5 });
+navSections.forEach(sec => navObserver.observe(sec));
 </script>
 
 </body>
