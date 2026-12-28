@@ -37,7 +37,7 @@ Open http://localhost:8000. The production site is hosted on GitHub Pages.
 
 Update project descriptions and links in `index.html`, visual tokens in `style.css`, and theme behavior in `theme.js`. Before committing, check mobile and desktop layouts, both themes, keyboard navigation and external links. Keep project and skill claims accurate; do not add personal or confidential information to the public repository.
 
-Use descriptive commit messages and document meaningful changes in the changelog. The redesign is version 2.0.0, using semantic versioning.
+Use descriptive commit messages and document meaningful changes in the changelog. The current version is 2.0.1, using semantic versioning.
 
 ## Author
 

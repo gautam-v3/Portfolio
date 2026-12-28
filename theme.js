@@ -23,6 +23,7 @@
   }
 
   if (!toggle) return;
+  toggle.hidden = false;
   let preference = readPreference();
   applyTheme(preference || (systemTheme.matches ? 'dark' : 'light'));
 
